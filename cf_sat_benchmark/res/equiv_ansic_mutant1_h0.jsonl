@@ -1,0 +1,9 @@
+{"note": "N_additive_expression loses alternative 0 (1 symbols)"}
+{"setup": 0.006027430000358436, "N": [234, 234], "bin": [237, 237], "sigma": 82}
+{"n": 0, "total": 0.00630865699986316, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.022356, "witness": false}
+{"n": 1, "total": 0.010385563999989245, "sat": 3.4718000279099215e-05, "clauses": 4836, "vars": 1307, "conflicts": 0, "rss_gb": 0.0233, "witness": false}
+{"n": 2, "total": 0.017959685000278114, "sat": 0.00017435900008422323, "clauses": 12236, "vars": 4127, "conflicts": 2, "rss_gb": 0.025092, "witness": false}
+{"n": 3, "total": 0.0315579890002482, "sat": 0.0011749550003514742, "clauses": 23622, "vars": 8934, "conflicts": 38, "rss_gb": 0.027652, "witness": false}
+{"n": 4, "total": 0.0540689730005397, "sat": 0.005626313999528065, "clauses": 40416, "vars": 16202, "conflicts": 100, "rss_gb": 0.029828, "witness": false}
+{"n": 5, "total": 0.08700481000050786, "sat": 0.009820209000281466, "clauses": 64040, "vars": 26405, "conflicts": 108, "rss_gb": 0.036612, "witness": true, "verified": true}
+{"done": true}

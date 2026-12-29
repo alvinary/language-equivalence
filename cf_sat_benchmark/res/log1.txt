@@ -1,0 +1,19 @@
+include_ansic_renamed_h1.jsonl n=15 289.3s sat=288.6s w=False timeout
+include_ansic_rightrec_h1.jsonl n=13 189.2s sat=188.7s w=False timeout
+equiv_ansic_renamed_h1.jsonl n=12 174.0s sat=173.3s w=False timeout
+equiv_ansic_rightrec_h1.jsonl n=12 191.2s sat=190.5s w=False timeout
+equiv_sqlite_mutant2_h1.jsonl n=11 78.9s sat=76.9s w=True done
+equiv_sqlite_mutant5_h1.jsonl n=12 128.7s sat=126.3s w=True done
+include_ansic_renamed_h2.jsonl n=14 201.2s sat=200.6s w=False timeout
+include_ansic_rightrec_h2.jsonl n=13 184.1s sat=183.6s w=False timeout
+equiv_ansic_renamed_h2.jsonl n=12 161.0s sat=160.4s w=False timeout
+equiv_ansic_rightrec_h2.jsonl n=12 200.7s sat=199.8s w=False timeout
+equiv_sqlite_mutant2_h2.jsonl n=11 60.8s sat=58.8s w=True done
+equiv_sqlite_mutant5_h2.jsonl n=12 151.2s sat=148.5s w=True done
+cadical195 include ansic renamed 13 exit=0 {"n": 13, "total": 107.94814628899985, "sat": 107.43318105399885, "clauses": 356460, "vars": 156455, "conflicts": 623810, "rss_gb": 0.22718, "witness": false}
+cadical195 equiv sqlite mutant5 22 exit=0 {"n": 12, "total": 144.438069748001, "sat": 140.6018267039999, "clauses": 1920936, "vars": 772046, "conflicts": 317271, "rss_gb": 0.483044, "witness": true, "verified": true}
+glucose4 include ansic renamed 13 exit=0 {"n": 13, "total": 115.2119785699997, "sat": 114.53631458999735, "clauses": 356460, "vars": 156455, "conflicts": 259326, "rss_gb": 0.137204, "witness": false}
+glucose4 equiv sqlite mutant5 22 exit=124 {"n": 10, "total": 169.34179906399913, "sat": 167.8007229829982, "clauses": 1196500, "vars": 485175, "conflicts": 129235, "rss_gb": 0.306924, "witness": false}
+minisat22 include ansic renamed 13 exit=124 {"n": 12, "total": 104.8781210670004, "sat": 104.49269178699797, "clauses": 290058, "vars": 128040, "conflicts": 235338, "rss_gb": 0.126308, "witness": false}
+minisat22 equiv sqlite mutant5 22 exit=124 {"n": 10, "total": 265.93619726999896, "sat": 264.31055849500444, "clauses": 1196500, "vars": 485175, "conflicts": 167613, "rss_gb": 0.340772, "witness": false}
+ALLDONE

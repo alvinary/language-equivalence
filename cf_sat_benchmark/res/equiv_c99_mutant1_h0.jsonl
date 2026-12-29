@@ -1,0 +1,8 @@
+{"note": "N_static_assert loses alternative 1 (4 symbols)"}
+{"setup": 0.008605887000157963, "N": [382, 380], "bin": [393, 390], "sigma": 113}
+{"n": 0, "total": 0.00885724699946877, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.023192, "witness": false}
+{"n": 1, "total": 0.0159806359997674, "sat": 6.702199971186928e-05, "clauses": 8941, "vars": 2181, "conflicts": 1, "rss_gb": 0.0246, "witness": false}
+{"n": 2, "total": 0.028587140000126965, "sat": 0.0005820710002808482, "clauses": 22307, "vars": 6945, "conflicts": 13, "rss_gb": 0.026904, "witness": false}
+{"n": 3, "total": 0.05261947899998631, "sat": 0.004620519000127388, "clauses": 42447, "vars": 15075, "conflicts": 99, "rss_gb": 0.030744, "witness": false}
+{"n": 4, "total": 0.10075157000028412, "sat": 0.020271239000067, "clauses": 71710, "vars": 27354, "conflicts": 179, "rss_gb": 0.037912, "witness": true, "verified": true}
+{"done": true}

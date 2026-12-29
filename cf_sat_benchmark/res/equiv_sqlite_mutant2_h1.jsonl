@@ -1,0 +1,15 @@
+{"note": "N_anylist loses alternative 0 (0 symbols)"}
+{"setup": 0.017836154000178794, "N": [811, 811], "bin": [822, 822], "sigma": 166}
+{"n": 0, "total": 0.018122747000234085, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.024312, "witness": false}
+{"n": 1, "total": 0.03249756400055048, "sat": 0.00012830400009988807, "clauses": 18908, "vars": 4394, "conflicts": 0, "rss_gb": 0.027176, "witness": false}
+{"n": 2, "total": 0.05968775400015147, "sat": 0.000641704000372556, "clauses": 47100, "vars": 14230, "conflicts": 6, "rss_gb": 0.031912, "witness": false}
+{"n": 3, "total": 0.10766683699966961, "sat": 0.005285278000883409, "clauses": 89508, "vars": 31152, "conflicts": 42, "rss_gb": 0.039848, "witness": false}
+{"n": 4, "total": 0.23161251500005164, "sat": 0.05822175900084403, "clauses": 151064, "vars": 56804, "conflicts": 235, "rss_gb": 0.052136, "witness": false}
+{"n": 5, "total": 0.528368066999974, "sat": 0.25085767900054634, "clauses": 236700, "vars": 92830, "conflicts": 890, "rss_gb": 0.075816, "witness": false}
+{"n": 6, "total": 1.7267403020005077, "sat": 1.3037569500002064, "clauses": 351348, "vars": 140874, "conflicts": 2951, "rss_gb": 0.11332, "witness": false}
+{"n": 7, "total": 4.514552868999999, "sat": 3.8981539509995855, "clauses": 499940, "vars": 202580, "conflicts": 6909, "rss_gb": 0.144168, "witness": false}
+{"n": 8, "total": 8.255288770000334, "sat": 7.3761178759996255, "clauses": 687408, "vars": 279592, "conflicts": 24380, "rss_gb": 0.160808, "witness": false}
+{"n": 9, "total": 16.80620129700037, "sat": 15.629303163998884, "clauses": 918684, "vars": 373554, "conflicts": 57314, "rss_gb": 0.202152, "witness": false}
+{"n": 10, "total": 41.65566132399999, "sat": 40.12930717499876, "clauses": 1198700, "vars": 486110, "conflicts": 137794, "rss_gb": 0.238632, "witness": false}
+{"n": 11, "total": 78.85757729200031, "sat": 76.90881367899874, "clauses": 1532388, "vars": 618904, "conflicts": 237448, "rss_gb": 0.295336, "witness": true, "verified": true}
+{"done": true}

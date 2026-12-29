@@ -1,0 +1,8 @@
+ansic 15 0.7s clauses=519,420 vars=225,027 rss=0.14GB
+ansic 22 2.2s clauses=1,481,073 vars=613,205 rss=0.38GB
+c99 15 1.2s clauses=883,995 vars=376,898 rss=0.24GB
+c99 22 3.7s clauses=2,496,263 vars=1,024,930 rss=0.55GB
+sqlite 15 2.8s clauses=1,854,450 vars=789,327 rss=0.45GB
+sqlite 22 9.1s clauses=5,229,598 vars=2,147,222 rss=1.38GB
+postgres 15 20.6s clauses=12,538,095 vars=4,884,594 rss=2.84GB
+postgres exit 2

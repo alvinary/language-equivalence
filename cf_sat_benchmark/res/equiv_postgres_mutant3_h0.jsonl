@@ -1,0 +1,6 @@
+{"note": "N_FetchStmt loses alternative 1 (2 symbols)"}
+{"setup": 0.14521756000067398, "N": [4897, 4896], "bin": [5228, 5227], "sigma": 541}
+{"n": 0, "total": 0.14580113900046854, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.038264, "witness": false}
+{"n": 1, "total": 0.2835676690001492, "sat": 0.00020080400008737342, "clauses": 178227, "vars": 26412, "conflicts": 1, "rss_gb": 0.058792, "witness": false}
+{"n": 2, "total": 0.557649979999951, "sat": 0.029530884999985574, "clauses": 413013, "vars": 85669, "conflicts": 48, "rss_gb": 0.10116, "witness": true, "verified": true}
+{"done": true}

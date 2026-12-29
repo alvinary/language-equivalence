@@ -1,0 +1,15 @@
+{"setup": 0.009114253999996436, "N": [382, 420], "bin": [393, 433], "sigma": 113}
+{"n": 0, "total": 0.009362231000068277, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.023164, "witness": false}
+{"n": 1, "total": 0.015056985999763128, "sat": 4.5343000238062814e-05, "clauses": 7728, "vars": 1435, "conflicts": 1, "rss_gb": 0.024188, "witness": false}
+{"n": 2, "total": 0.024782194999716012, "sat": 0.0002458860003571317, "clauses": 17814, "vars": 4667, "conflicts": 6, "rss_gb": 0.026108, "witness": false}
+{"n": 3, "total": 0.04072367399976429, "sat": 0.0016442140004073735, "clauses": 31477, "vars": 10008, "conflicts": 55, "rss_gb": 0.029052, "witness": false}
+{"n": 4, "total": 0.07039157100007287, "sat": 0.010013534000790969, "clauses": 49936, "vars": 17850, "conflicts": 193, "rss_gb": 0.033916, "witness": false}
+{"n": 5, "total": 0.1325998319998689, "sat": 0.04245725800092259, "clauses": 74410, "vars": 28586, "conflicts": 541, "rss_gb": 0.038908, "witness": false}
+{"n": 6, "total": 0.41568321399972774, "sat": 0.28378152000095724, "clauses": 106118, "vars": 42609, "conflicts": 1930, "rss_gb": 0.051708, "witness": false}
+{"n": 7, "total": 2.192383284999778, "sat": 2.0080904590008686, "clauses": 146279, "vars": 60312, "conflicts": 16793, "rss_gb": 0.076412, "witness": false}
+{"n": 8, "total": 5.266658663999806, "sat": 5.016771050000898, "clauses": 196112, "vars": 82088, "conflicts": 47342, "rss_gb": 0.083708, "witness": false}
+{"n": 9, "total": 12.221326998999757, "sat": 11.890950703000726, "clauses": 256836, "vars": 108330, "conflicts": 122289, "rss_gb": 0.105724, "witness": false}
+{"n": 10, "total": 26.71602693800014, "sat": 26.285698451000826, "clauses": 329670, "vars": 139431, "conflicts": 247662, "rss_gb": 0.1399, "witness": false}
+{"n": 11, "total": 71.74234268100008, "sat": 71.18958490200066, "clauses": 415833, "vars": 175784, "conflicts": 575737, "rss_gb": 0.163708, "witness": false}
+{"n": 12, "total": 167.66153914100005, "sat": 166.96564692600032, "clauses": 516544, "vars": 217782, "conflicts": 1099329, "rss_gb": 0.195964, "witness": false}
+{"timeout": 300}

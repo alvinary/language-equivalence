@@ -1,0 +1,4 @@
+{"setup": 0.022366316000443476, "N": [811, 811], "bin": [822, 822], "sigma": 166}
+{"n": 0, "total": 0.022795369000050414, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.024372, "witness": false}
+{"n": 1, "total": 0.03709643900037918, "sat": 0.00048008799967647064, "clauses": 17928, "vars": 4398, "conflicts": 0, "rss_gb": 0.027364, "witness": true, "verified": true}
+{"done": true}

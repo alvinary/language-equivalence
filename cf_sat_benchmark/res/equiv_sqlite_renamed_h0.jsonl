@@ -1,0 +1,14 @@
+{"setup": 0.019622382999841648, "N": [811, 811], "bin": [822, 822], "sigma": 166}
+{"n": 0, "total": 0.019970911999735108, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.024472, "witness": false}
+{"n": 1, "total": 0.03445039500002167, "sat": 0.00013798099962514243, "clauses": 18916, "vars": 4398, "conflicts": 0, "rss_gb": 0.027416, "witness": false}
+{"n": 2, "total": 0.061005624999779684, "sat": 0.0006671169994660886, "clauses": 47124, "vars": 14242, "conflicts": 6, "rss_gb": 0.032152, "witness": false}
+{"n": 3, "total": 0.10858143399991604, "sat": 0.0047112909992392815, "clauses": 89556, "vars": 31176, "conflicts": 44, "rss_gb": 0.040088, "witness": false}
+{"n": 4, "total": 0.2051825660000759, "sat": 0.033353417999023804, "clauses": 151144, "vars": 56844, "conflicts": 219, "rss_gb": 0.052376, "witness": false}
+{"n": 5, "total": 0.496134383000026, "sat": 0.2202397909991305, "clauses": 236820, "vars": 92890, "conflicts": 856, "rss_gb": 0.076056, "witness": false}
+{"n": 6, "total": 1.8615896420001263, "sat": 1.4384773749989108, "clauses": 351516, "vars": 140958, "conflicts": 3054, "rss_gb": 0.114072, "witness": false}
+{"n": 7, "total": 5.277791818999958, "sat": 4.635203822998392, "clauses": 500164, "vars": 202692, "conflicts": 9276, "rss_gb": 0.13916, "witness": false}
+{"n": 8, "total": 8.359583328000099, "sat": 7.453969457998028, "clauses": 687696, "vars": 279736, "conflicts": 23112, "rss_gb": 0.18524, "witness": false}
+{"n": 9, "total": 18.498560490999807, "sat": 17.29897589499842, "clauses": 919044, "vars": 373734, "conflicts": 63543, "rss_gb": 0.213784, "witness": false}
+{"n": 10, "total": 45.901358402999904, "sat": 44.33369289999837, "clauses": 1199140, "vars": 486330, "conflicts": 141083, "rss_gb": 0.24668, "witness": false}
+{"n": 11, "total": 100.6330940150001, "sat": 98.63143062199879, "clauses": 1532916, "vars": 619168, "conflicts": 283053, "rss_gb": 0.330136, "witness": false}
+{"timeout": 300}

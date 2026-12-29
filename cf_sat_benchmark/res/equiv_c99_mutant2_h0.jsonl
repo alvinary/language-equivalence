@@ -1,0 +1,8 @@
+{"note": "N_type_qualifier_list_opt loses alternative 0 (1 symbols)"}
+{"setup": 0.008714300000065123, "N": [382, 382], "bin": [393, 393], "sigma": 113}
+{"n": 0, "total": 0.009005475000776642, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.023204, "witness": false}
+{"n": 1, "total": 0.01636464400053228, "sat": 6.315799964795588e-05, "clauses": 8919, "vars": 2172, "conflicts": 1, "rss_gb": 0.024612, "witness": false}
+{"n": 2, "total": 0.02895776800050953, "sat": 0.0005730749990107142, "clauses": 22250, "vars": 6921, "conflicts": 13, "rss_gb": 0.026916, "witness": false}
+{"n": 3, "total": 0.05336244699992676, "sat": 0.005027848999816342, "clauses": 42351, "vars": 15033, "conflicts": 99, "rss_gb": 0.0305, "witness": false}
+{"n": 4, "total": 0.09034250100012287, "sat": 0.009044413999617973, "clauses": 71580, "vars": 27294, "conflicts": 111, "rss_gb": 0.037924, "witness": true, "verified": true}
+{"done": true}

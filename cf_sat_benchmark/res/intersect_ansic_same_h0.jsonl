@@ -1,0 +1,5 @@
+{"setup": 0.0060547350003616884, "N": [234, 234], "bin": [237, 237], "sigma": 82}
+{"n": 0, "total": 0.006311621000349987, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.022276, "witness": false}
+{"n": 1, "total": 0.009982734000004712, "sat": 2.4279000172100496e-05, "clauses": 4548, "vars": 1308, "conflicts": 0, "rss_gb": 0.02322, "witness": false}
+{"n": 2, "total": 0.016935821000515716, "sat": 0.0005128530001456966, "clauses": 11084, "vars": 4130, "conflicts": 1, "rss_gb": 0.02514, "witness": true, "verified": true}
+{"done": true}

@@ -1,0 +1,6 @@
+{"note": "N_type_specifier_no_typeid loses alternative 11 (1 symbols)"}
+{"setup": 0.008993188999738777, "N": [382, 382], "bin": [393, 393], "sigma": 113}
+{"n": 0, "total": 0.009249572000044282, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.023164, "witness": false}
+{"n": 1, "total": 0.016295544000058726, "sat": 6.186599966895301e-05, "clauses": 8943, "vars": 2184, "conflicts": 1, "rss_gb": 0.024572, "witness": false}
+{"n": 2, "total": 0.029147062999982154, "sat": 0.0007717429998592706, "clauses": 22324, "vars": 6958, "conflicts": 2, "rss_gb": 0.027132, "witness": true, "verified": true}
+{"done": true}

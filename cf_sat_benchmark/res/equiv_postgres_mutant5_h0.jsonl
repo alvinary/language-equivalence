@@ -1,0 +1,6 @@
+{"note": "N_unreserved_keyword loses alternative 139 (1 symbols)"}
+{"setup": 0.12530663300003653, "N": [4897, 4897], "bin": [5228, 5228], "sigma": 541}
+{"n": 0, "total": 0.12588588400012668, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.037996, "witness": false}
+{"n": 1, "total": 0.24604399500003638, "sat": 0.00019544699898688123, "clauses": 178229, "vars": 26414, "conflicts": 1, "rss_gb": 0.058988, "witness": false}
+{"n": 2, "total": 0.47214714100027777, "sat": 0.013225491999037331, "clauses": 413022, "vars": 85676, "conflicts": 9, "rss_gb": 0.101228, "witness": true, "verified": true}
+{"done": true}

@@ -1,0 +1,10 @@
+{"note": "N_orconf loses alternative 0 (0 symbols)"}
+{"setup": 0.01719412900001771, "N": [811, 811], "bin": [822, 822], "sigma": 166}
+{"n": 0, "total": 0.017494902000180446, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.02442, "witness": false}
+{"n": 1, "total": 0.03222478800034878, "sat": 0.00011501199969643494, "clauses": 18910, "vars": 4395, "conflicts": 0, "rss_gb": 0.027284, "witness": false}
+{"n": 2, "total": 0.05966983500002243, "sat": 0.0006199349991220515, "clauses": 47106, "vars": 14233, "conflicts": 6, "rss_gb": 0.03202, "witness": false}
+{"n": 3, "total": 0.11035779400026513, "sat": 0.005077161999906821, "clauses": 89520, "vars": 31158, "conflicts": 44, "rss_gb": 0.040084, "witness": false}
+{"n": 4, "total": 0.212180131000423, "sat": 0.03303515400057222, "clauses": 151084, "vars": 56814, "conflicts": 222, "rss_gb": 0.052372, "witness": false}
+{"n": 5, "total": 0.5623630120007874, "sat": 0.272246852000535, "clauses": 236730, "vars": 92845, "conflicts": 921, "rss_gb": 0.076052, "witness": false}
+{"n": 6, "total": 0.811858955000389, "sat": 0.36877632300002006, "clauses": 351390, "vars": 140895, "conflicts": 1034, "rss_gb": 0.112532, "witness": true, "verified": true}
+{"done": true}

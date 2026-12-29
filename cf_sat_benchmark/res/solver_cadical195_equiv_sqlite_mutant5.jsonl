@@ -1,0 +1,16 @@
+{"note": "N_eidlist loses alternative 0 (5 symbols)"}
+{"setup": 0.028389606000928325, "N": [811, 808], "bin": [822, 818], "sigma": 166}
+{"n": 0, "total": 0.028804261000914266, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.024424, "witness": false}
+{"n": 1, "total": 0.05664968200107978, "sat": 0.00020577800023602322, "clauses": 18904, "vars": 4389, "conflicts": 0, "rss_gb": 0.02798, "witness": false}
+{"n": 2, "total": 0.10695397200106527, "sat": 0.0010127579989784863, "clauses": 47076, "vars": 14211, "conflicts": 5, "rss_gb": 0.033356, "witness": false}
+{"n": 3, "total": 0.1945914330008236, "sat": 0.008112011999401147, "clauses": 89436, "vars": 31106, "conflicts": 43, "rss_gb": 0.042468, "witness": false}
+{"n": 4, "total": 0.3913979120006843, "sat": 0.07579585799976485, "clauses": 150904, "vars": 56714, "conflicts": 210, "rss_gb": 0.056292, "witness": false}
+{"n": 5, "total": 0.7945427329996164, "sat": 0.28357052999854204, "clauses": 236400, "vars": 92675, "conflicts": 661, "rss_gb": 0.082532, "witness": false}
+{"n": 6, "total": 2.972706480000852, "sat": 2.1973357229999237, "clauses": 350844, "vars": 140629, "conflicts": 2887, "rss_gb": 0.133348, "witness": false}
+{"n": 7, "total": 6.997359045000849, "sat": 5.88092539399986, "clauses": 499156, "vars": 202216, "conflicts": 9899, "rss_gb": 0.173924, "witness": false}
+{"n": 8, "total": 10.124685558999772, "sat": 8.73896591599987, "clauses": 686256, "vars": 279076, "conflicts": 24047, "rss_gb": 0.184548, "witness": false}
+{"n": 9, "total": 18.26614281900038, "sat": 16.564025117999336, "clauses": 917064, "vars": 372849, "conflicts": 51836, "rss_gb": 0.24074, "witness": false}
+{"n": 10, "total": 45.271351512001274, "sat": 42.918924149000304, "clauses": 1196500, "vars": 485175, "conflicts": 124490, "rss_gb": 0.353252, "witness": false}
+{"n": 11, "total": 119.10894398100027, "sat": 116.0351197330001, "clauses": 1529484, "vars": 617694, "conflicts": 273547, "rss_gb": 0.377828, "witness": false}
+{"n": 12, "total": 144.438069748001, "sat": 140.6018267039999, "clauses": 1920936, "vars": 772046, "conflicts": 317271, "rss_gb": 0.483044, "witness": true, "verified": true}
+{"done": true}

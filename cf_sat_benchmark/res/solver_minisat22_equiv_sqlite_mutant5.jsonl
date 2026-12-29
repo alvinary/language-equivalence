@@ -1,0 +1,13 @@
+{"note": "N_eidlist loses alternative 0 (5 symbols)"}
+{"setup": 0.017495733000032487, "N": [811, 808], "bin": [822, 818], "sigma": 166}
+{"n": 0, "total": 0.0176595670000097, "sat": 0.0, "clauses": 0, "vars": 0, "conflicts": 0, "rss_gb": 0.024228, "witness": false}
+{"n": 1, "total": 0.0305304689991317, "sat": 0.00021756900241598487, "clauses": 18904, "vars": 4389, "conflicts": 0, "rss_gb": 0.02538, "witness": false}
+{"n": 2, "total": 0.0554532879996259, "sat": 0.0005743190013163257, "clauses": 47076, "vars": 14211, "conflicts": 4, "rss_gb": 0.029092, "witness": false}
+{"n": 3, "total": 0.10218734299996868, "sat": 0.006243279001864721, "clauses": 89436, "vars": 31106, "conflicts": 55, "rss_gb": 0.034852, "witness": false}
+{"n": 4, "total": 0.1925588220001373, "sat": 0.033969994003200554, "clauses": 150904, "vars": 56714, "conflicts": 205, "rss_gb": 0.043556, "witness": false}
+{"n": 5, "total": 0.4404310270001588, "sat": 0.18494610400375677, "clauses": 236400, "vars": 92675, "conflicts": 862, "rss_gb": 0.059684, "witness": false}
+{"n": 6, "total": 1.4348591660000238, "sat": 1.0495686570029648, "clauses": 350844, "vars": 140629, "conflicts": 3164, "rss_gb": 0.073252, "witness": false}
+{"n": 7, "total": 5.063257994999731, "sat": 4.498255920001611, "clauses": 499156, "vars": 202216, "conflicts": 8655, "rss_gb": 0.099236, "witness": false}
+{"n": 8, "total": 19.258672006999404, "sat": 18.30509010500282, "clauses": 686256, "vars": 279076, "conflicts": 23144, "rss_gb": 0.128548, "witness": false}
+{"n": 9, "total": 84.17728674499995, "sat": 82.90839695400427, "clauses": 917064, "vars": 372849, "conflicts": 67745, "rss_gb": 0.197156, "witness": false}
+{"n": 10, "total": 265.93619726999896, "sat": 264.31055849500444, "clauses": 1196500, "vars": 485175, "conflicts": 167613, "rss_gb": 0.340772, "witness": false}
